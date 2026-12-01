@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+.env*
+secrets/
+*.key
+*.pem
+*.apk
+*.aab

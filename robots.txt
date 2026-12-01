@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://naan1k.github.io/sitemap.xml
